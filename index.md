@@ -7,4 +7,4 @@ This tool is used only by the owner of NovaGadgets to publish Pins to their own 
 - No data from other Pinterest users is collected, sold or shared.
 - Access can be revoked at any time in Pinterest settings.
 
-Contact: Contact: saadlachhabi531@gmail.com
+Contact: saadlachhabi531@gmail.com
